@@ -1,0 +1,15 @@
+{
+    "name": "brainlessitc/brainlessitc-pdf-invoices-packing-slips-for-woo",
+    "description": "BrainlessITC PDF Invoices & Packing Slips for Woo.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=7.4",
+        "dompdf/dompdf": "^3.1",
+        "freemius/wordpress-sdk": "^2.13"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "platform": { "php": "7.4" }
+    }
+}

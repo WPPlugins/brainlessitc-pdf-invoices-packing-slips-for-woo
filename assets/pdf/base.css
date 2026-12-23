@@ -1,0 +1,146 @@
+/* Shared PDF styles (rendered by Dompdf: CSS 2.1 + some CSS3). */
+@page {
+	margin: 16mm 14mm 22mm 14mm;
+}
+body {
+	font-size: 9pt;
+	line-height: 1.35;
+	color: #222222;
+	margin: 0;
+}
+.bitcpdf-page-break {
+	page-break-before: always;
+}
+table {
+	border-collapse: collapse;
+	width: 100%;
+}
+td, th {
+	vertical-align: top;
+	text-align: left;
+	padding: 0;
+}
+h1, h2, h3, p {
+	margin: 0;
+}
+h3 {
+	font-size: 8pt;
+	text-transform: uppercase;
+	letter-spacing: 0.5pt;
+	color: #666666;
+	margin-bottom: 3pt;
+}
+.strong, .store-name, .item-name {
+	font-weight: bold;
+}
+.logo img {
+	width: auto;
+}
+.store-name-large {
+	font-size: 16pt;
+	font-weight: bold;
+}
+
+/* Long words (product names, emails, URLs) must wrap inside their cell. */
+.item-name, .item-meta, .item-sku, .address, .store, .contact, .notes, .summary-notes {
+	word-wrap: break-word;
+	overflow-wrap: break-word;
+}
+
+/* Items table. Header row repeats on every page; rows are not split. */
+.items {
+	margin-top: 14pt;
+	border-collapse: separate;
+	border-spacing: 0;
+}
+.items thead {
+	display: table-header-group;
+}
+.items tr {
+	page-break-inside: avoid;
+}
+.items th {
+	font-size: 8pt;
+	padding: 5pt 6pt;
+	color: #ffffff;
+	font-weight: bold;
+}
+.items td {
+	padding: 6pt;
+	border-bottom: 0.5pt solid #dddddd;
+}
+.items .col-qty, .items .col-price, .items .col-tax, .items .col-total, .items .col-weight, .items .col-check {
+	text-align: right;
+	white-space: nowrap;
+}
+.items .col-qty {
+	width: 12%;
+}
+.items .col-price, .items .col-tax, .items .col-total {
+	width: 15%;
+}
+.item-sku, .item-meta, .item-refunded {
+	font-size: 7.5pt;
+	color: #555555;
+}
+.item-refunded {
+	color: #a00000;
+}
+
+/* Summary (notes + totals). */
+.summary {
+	margin-top: 10pt;
+	page-break-inside: avoid;
+}
+.summary-notes {
+	width: 52%;
+	padding-right: 18pt;
+}
+.summary-notes h3 {
+	margin-top: 4pt;
+}
+.totals th, .totals td {
+	padding: 4pt 6pt;
+	border-bottom: 0.5pt solid #eeeeee;
+}
+.totals td {
+	text-align: right;
+}
+.totals tr.order_total th, .totals tr.order_total td {
+	font-weight: bold;
+	font-size: 10.5pt;
+	border-top: 1.2pt solid #333333;
+	border-bottom: none;
+}
+.totals tr.bitcpdf_net_total th, .totals tr.bitcpdf_net_total td {
+	font-weight: bold;
+}
+.totals small {
+	font-size: 7pt;
+	color: #555555;
+	font-weight: normal;
+}
+.totals del {
+	color: #888888;
+}
+
+.notes {
+	margin-top: 14pt;
+	padding-top: 6pt;
+	border-top: 0.5pt solid #dddddd;
+	font-size: 8.5pt;
+}
+
+/* Footer repeated on every page (fixed elements repeat in Dompdf). */
+.page-footer {
+	position: fixed;
+	left: 0;
+	right: 0;
+	bottom: -14mm;
+	height: 10mm;
+	font-size: 7.5pt;
+	color: #666666;
+	text-align: center;
+	border-top: 0.5pt solid #dddddd;
+	padding-top: 2mm;
+}

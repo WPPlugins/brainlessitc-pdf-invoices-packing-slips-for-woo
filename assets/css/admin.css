@@ -1,0 +1,103 @@
+/* BrainlessITC PDF Invoices – admin. */
+.bitcpdf-meta-box .bitcpdf-doc {
+	margin: 0 0 12px;
+}
+.bitcpdf-meta-box .bitcpdf-doc .description {
+	margin: 4px 0 0;
+}
+.bitcpdf-meta-box .bitcpdf-button {
+	width: 100%;
+	text-align: center;
+}
+.bitcpdf-pdf {
+	font-size: 10px;
+	font-weight: 600;
+	opacity: 0.7;
+}
+
+/* Orders list action buttons. */
+.wc-action-button-bitcpdf-invoice::after,
+.wc-action-button-bitcpdf-packing-slip::after,
+.wc-action-button[class*="wc-action-button-bitcpdf-"]::after {
+	font-family: dashicons !important;
+	content: "\f497" !important; /* dashicons-media-document (add-on documents) */
+}
+.wc-action-button.wc-action-button-bitcpdf-invoice::after {
+	content: "\f18e" !important; /* dashicons-money-alt */
+}
+.wc-action-button.wc-action-button-bitcpdf-packing-slip::after {
+	content: "\f480" !important; /* dashicons-archive */
+}
+
+/* Settings. */
+.bitcpdf-columns {
+	display: flex;
+	gap: 24px;
+	align-items: flex-start;
+	margin-top: 16px;
+}
+.bitcpdf-main {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+.bitcpdf-side {
+	flex: 0 0 280px;
+}
+@media (max-width: 960px) {
+	.bitcpdf-columns {
+		display: block;
+	}
+	.bitcpdf-side {
+		margin-top: 24px;
+	}
+}
+.bitcpdf-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	padding: 12px 16px;
+	margin-bottom: 16px;
+}
+.bitcpdf-card h2 {
+	margin: 0 0 8px;
+	font-size: 14px;
+}
+.bitcpdf-card ul {
+	margin: 0 0 8px 18px;
+	list-style: disc;
+}
+.bitcpdf-status {
+	list-style: none !important;
+	margin-left: 0 !important;
+}
+.bitcpdf-status li.ok .dashicons {
+	color: #008a20;
+}
+.bitcpdf-status li.error .dashicons {
+	color: #d63638;
+}
+.bitcpdf-checklist label {
+	display: inline-block;
+	min-width: 220px;
+	margin: 0 12px 6px 0;
+}
+.bitcpdf-logo-preview img {
+	max-width: 240px;
+	max-height: 100px;
+	height: auto;
+	display: block;
+	margin-bottom: 8px;
+	border: 1px solid #dcdcde;
+	padding: 4px;
+	background: #fff;
+}
+.bitcpdf-register-search {
+	margin: 0 0 12px;
+}
+.bitcpdf-register td,
+.bitcpdf-register th {
+	vertical-align: middle;
+}
+.bitcpdf-bulk-notice ul {
+	list-style: disc;
+	margin-left: 20px;
+}

@@ -1,0 +1,36 @@
+/* Classic invoice. */
+.header td.logo {
+	width: 50%;
+}
+.header td.store {
+	width: 50%;
+	text-align: right;
+	font-size: 8.5pt;
+}
+.doc-title {
+	font-size: 20pt;
+	font-weight: bold;
+	margin: 16pt 0 10pt 0;
+	text-transform: uppercase;
+	letter-spacing: 1pt;
+}
+.addresses td.address {
+	width: 30%;
+	padding-right: 10pt;
+}
+.addresses td.order-data {
+	width: 40%;
+}
+.order-data th, .order-data td {
+	padding: 1.5pt 0;
+	font-size: 8.5pt;
+}
+.order-data th {
+	font-weight: normal;
+	color: #555555;
+	padding-right: 8pt;
+	width: 45%;
+}
+.contact {
+	margin-top: 2pt;
+}

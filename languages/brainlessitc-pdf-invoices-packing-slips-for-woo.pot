@@ -1,0 +1,903 @@
+# Copyright (C) 2026 BrainlessITC
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: BrainlessITC PDF Invoices & Packing Slips for Woo 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/brainlessitc-pdf-invoices-packing-slips-for-woo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-10-24 04:42:52+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Domain: brainlessitc-pdf-invoices-packing-slips-for-woo\n"
+
+#. translators: 1: required PHP version, 2: current PHP version.
+#: brainlessitc-pdf-invoices-packing-slips-for-woo.php:44
+#, php-format
+msgid "BrainlessITC PDF Invoices & Packing Slips requires PHP %1$s or newer. You are running PHP %2$s."
+msgstr ""
+
+#: includes/addon-box.php:16
+msgid "Need more documents?"
+msgstr ""
+
+#: includes/addon-box.php:17
+msgid "The separate Pro add-on adds:"
+msgstr ""
+
+#: includes/addon-box.php:19
+msgid "Credit notes for refunds"
+msgstr ""
+
+#: includes/addon-box.php:20
+msgid "Proforma invoices and shipping labels"
+msgstr ""
+
+#: includes/addon-box.php:21
+msgid "More invoice layouts"
+msgstr ""
+
+#: includes/addon-box.php:22
+msgid "Yearly or monthly number resets"
+msgstr ""
+
+#: includes/addon-box.php:23
+msgid "Custom fields and product images"
+msgstr ""
+
+#: includes/addon-box.php:24
+msgid "PDF archive and ZIP export"
+msgstr ""
+
+#: includes/addon-box.php:27
+msgid "Learn more"
+msgstr ""
+
+#: src/Admin/Download_Handler.php:151 src/Admin/Order_Actions.php:241
+msgid "This link has expired. Please go back, reload the page and try again."
+msgstr ""
+
+#: src/Admin/Download_Handler.php:154
+msgid "You are not allowed to access this document."
+msgstr ""
+
+#: src/Admin/Download_Handler.php:160
+msgid "Unknown document type."
+msgstr ""
+
+#: src/Admin/Download_Handler.php:166
+msgid "No valid orders were selected."
+msgstr ""
+
+#. translators: %d: maximum number of orders.
+#: src/Admin/Download_Handler.php:170 src/Admin/Order_Actions.php:263
+#, php-format
+msgid "Please select at most %d orders at once."
+msgstr ""
+
+#: src/Admin/Download_Handler.php:181
+msgid "The selected orders were not found."
+msgstr ""
+
+#: src/Admin/Download_Handler.php:201
+msgid "You are not allowed to download this document. If you are the customer, please log in or open the link from your order confirmation again."
+msgstr ""
+
+#: src/Admin/Download_Handler.php:236
+msgid "This download link has expired. Please log in to your account or contact us for a new copy."
+msgstr ""
+
+#: src/Admin/Download_Handler.php:247
+msgid "This document is not available for this order yet."
+msgstr ""
+
+#: src/Admin/Download_Handler.php:278
+msgid "Document not available"
+msgstr ""
+
+#: src/Admin/Order_Actions.php:94 src/Admin/Settings_Page.php:65 src/Admin/Settings_Page.php:162
+msgid "PDF Invoices & Packing Slips"
+msgstr ""
+
+#: src/Admin/Order_Actions.php:114
+msgid "Save the order to create documents."
+msgstr ""
+
+#. translators: 1: document number, 2: date.
+#: src/Admin/Order_Actions.php:132
+#, php-format
+msgid "No. %1$s, issued %2$s"
+msgstr ""
+
+#: src/Admin/Order_Actions.php:139
+msgid "Not available for the current order status."
+msgstr ""
+
+#: src/Admin/Order_Actions.php:142
+msgid "Not issued yet. Opening it issues the next number."
+msgstr ""
+
+#. translators: %s: document label, e.g. Invoice.
+#: src/Admin/Order_Actions.php:144
+#, php-format
+msgid "Create %s"
+msgstr ""
+
+#. translators: %s: document label, e.g. Invoice.
+#: src/Admin/Order_Actions.php:195
+#, php-format
+msgid "%s (PDF)"
+msgstr ""
+
+#. translators: %s: document label, e.g. Invoice.
+#: src/Admin/Order_Actions.php:215
+#, php-format
+msgid "PDF: %s"
+msgstr ""
+
+#: src/Admin/Order_Actions.php:244
+msgid "You are not allowed to create documents."
+msgstr ""
+
+#. translators: 1: number of skipped orders, 2: document label.
+#: src/Admin/Order_Actions.php:321
+#, php-format
+msgid "%1$d order was skipped for the %2$s PDF:"
+msgid_plural "%1$d orders were skipped for the %2$s PDF:"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: order number, 2: reason.
+#: src/Admin/Order_Actions.php:329
+#, php-format
+msgid "Order #%1$s: %2$s"
+msgstr ""
+
+#. translators: %d: number of orders.
+#: src/Admin/Order_Actions.php:339
+#, php-format
+msgid "Open the PDF for the other %d order"
+msgid_plural "Open the PDF for the other %d orders"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Register_Page.php:39
+msgid "Every issued document number is listed here, also when its order was deleted later. Numbers are never changed or re-used."
+msgstr ""
+
+#: src/Admin/Register_Page.php:45
+msgid "Search by number or order ID"
+msgstr ""
+
+#: src/Admin/Register_Page.php:46
+msgid "Number or order ID"
+msgstr ""
+
+#: src/Admin/Register_Page.php:47
+msgid "Search"
+msgstr ""
+
+#: src/Admin/Register_Page.php:51
+msgid "Number"
+msgstr ""
+
+#: src/Admin/Register_Page.php:52
+msgid "Document"
+msgstr ""
+
+#: src/Admin/Register_Page.php:53
+msgid "Order"
+msgstr ""
+
+#: src/Admin/Register_Page.php:54
+msgid "Issued"
+msgstr ""
+
+#: src/Admin/Register_Page.php:55
+msgid "Issued by"
+msgstr ""
+
+#: src/Admin/Register_Page.php:59
+msgid "No matching documents."
+msgstr ""
+
+#: src/Admin/Register_Page.php:59
+msgid "No invoice has been issued yet. Invoices appear here as soon as they get their number."
+msgstr ""
+
+#. translators: %d: order ID.
+#: src/Admin/Register_Page.php:81
+#, php-format
+msgid "Order %d was deleted"
+msgstr ""
+
+#: src/Admin/Register_Page.php:85
+msgid "Automatic"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:66
+msgid "PDF Invoices"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:80
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:123
+msgid "Choose a logo"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:124
+msgid "Use this image"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:125
+msgid "Reset all settings to their defaults? Issued invoices and invoice numbers are not affected."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:148
+msgid "Invoice Register"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:236
+msgid "Reset settings"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:237
+msgid "Restores all settings to their defaults. Issued invoices, invoice numbers and the next invoice number are kept."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:241
+msgid "Reset to defaults"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:315
+msgid "Choose image"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:316
+msgid "Remove"
+msgstr ""
+
+#. translators: 1: highest issued number, 2: example of the next formatted number.
+#: src/Admin/Settings_Page.php:355
+#, php-format
+msgid "Highest number issued so far: %1$d. The next invoice will be %2$s. You can only move the number forward, so issued numbers are never re-used."
+msgstr ""
+
+#. translators: %s: example of the first formatted number.
+#: src/Admin/Settings_Page.php:364
+#, php-format
+msgid "No invoice has been issued yet. The first invoice will be %s."
+msgstr ""
+
+#. translators: %s: example date.
+#: src/Admin/Settings_Page.php:385
+#, php-format
+msgid "Example: %s"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:413
+msgid "Create an order to preview the layouts."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:416
+msgid "Save first, then preview with your latest order (no invoice number is issued):"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:452 src/Admin/Settings_Page.php:475
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:459
+msgid "The preview could not be created."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:491
+msgid "The settings were reset to their defaults."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:505
+msgid "PDF library"
+msgstr ""
+
+#. translators: %s: version number.
+#: src/Admin/Settings_Page.php:508
+#, php-format
+msgid "Dompdf %s"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:508
+msgid "Missing – reinstall the plugin"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:511
+msgid "Invoice register"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:513
+msgid "Tables missing – deactivate and activate the plugin"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:513
+msgid "OK (transactional)"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:513
+msgid "OK, but not InnoDB: numbers stay unique, gaps are possible under heavy load"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:516
+msgid "Temporary folder"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:518
+msgid "Writable"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:518
+msgid "Not writable: uploads/bitcpdf"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:522
+msgid "Status"
+msgstr ""
+
+#: src/Documents/Invoice.php:51 src/Settings.php:37 src/Settings.php:199
+msgid "Invoice"
+msgstr ""
+
+#: src/Documents/Invoice.php:244
+msgid "Invoices can only be created for orders."
+msgstr ""
+
+#. translators: 1: order number, 2: order status.
+#: src/Documents/Invoice.php:254
+#, php-format
+msgid "No invoice was created for order #%1$s: invoices are not allowed for orders with the status \"%2$s\". You can change this in WooCommerce > PDF Invoices > Email."
+msgstr ""
+
+#: src/Documents/Invoice.php:335
+msgid "No invoice is available for this order yet."
+msgstr ""
+
+#: src/Documents/Packing_Slip.php:36 src/Settings.php:38 src/Settings.php:330
+msgid "Packing Slip"
+msgstr ""
+
+#. translators: %s: document label, e.g. Invoice.
+#: src/Frontend/Customer_Downloads.php:94
+#, php-format
+msgid "Download %s (PDF)"
+msgstr ""
+
+#: src/Generator.php:49
+msgid "This document is not available for this order."
+msgstr ""
+
+#: src/Generator.php:68
+msgid "No orders were selected."
+msgstr ""
+
+#: src/Generator.php:127
+msgid "PREVIEW"
+msgstr ""
+
+#: src/Numbering.php:150
+msgid "Invalid document request."
+msgstr ""
+
+#: src/Numbering.php:175
+msgid "The invoice number sequence could not be read."
+msgstr ""
+
+#: src/Numbering.php:235
+msgid "The document could not be saved."
+msgstr ""
+
+#: src/Numbering.php:245
+msgid "The document number could not be issued. Please try again."
+msgstr ""
+
+#: src/Numbering.php:295
+msgid "The next invoice number must be between 1 and 999999999999."
+msgstr ""
+
+#. translators: %d: highest issued number.
+#: src/Numbering.php:313
+#, php-format
+msgid "The next invoice number must be higher than %d, the highest number already issued. Issued numbers are never re-used."
+msgstr ""
+
+#: src/Numbering.php:326
+msgid "The next invoice number could not be saved."
+msgstr ""
+
+#. translators: %s: document label, e.g. Invoice.
+#: src/Order_Data.php:50
+#, php-format
+msgid "%s number"
+msgstr ""
+
+#. translators: %s: document label, e.g. Invoice.
+#: src/Order_Data.php:55
+#, php-format
+msgid "%s date"
+msgstr ""
+
+#: src/Order_Data.php:307
+msgid "Net total after refunds"
+msgstr ""
+
+#: src/Pdf_Engine.php:72
+msgid "The PDF library is missing. Please reinstall the plugin."
+msgstr ""
+
+#: src/Pdf_Engine.php:75
+msgid "The folder uploads/bitcpdf could not be created. Check the permissions of the uploads folder."
+msgstr ""
+
+#: src/Pdf_Engine.php:137
+msgid "The PDF could not be generated. Details were written to WooCommerce > Status > Logs."
+msgstr ""
+
+#: src/Pdf_Engine.php:143
+msgid "The PDF could not be generated."
+msgstr ""
+
+#. translators: Do not translate {PAGE_NUM} and {PAGE_COUNT}.
+#: src/Pdf_Engine.php:161
+msgid "Page {PAGE_NUM} of {PAGE_COUNT}"
+msgstr ""
+
+#. translators: %s: required WooCommerce version.
+#: src/Plugin.php:98
+#, php-format
+msgid "BrainlessITC PDF Invoices & Packing Slips needs WooCommerce %s or newer to be installed and active. It does nothing until then."
+msgstr ""
+
+#: src/Privacy.php:31
+msgid "When you place an order we create an invoice for it. The invoice contains the order details you gave us (name, billing and shipping address, email address, phone number and the products ordered) and is kept for as long as we are legally required to keep accounting records. Invoices are created on our own server; no data is sent to third parties to create them."
+msgstr ""
+
+#: src/Settings.php:35
+msgid "General"
+msgstr ""
+
+#: src/Settings.php:36
+msgid "Store Details"
+msgstr ""
+
+#: src/Settings.php:39 src/Settings.php:152
+msgid "Email"
+msgstr ""
+
+#: src/Settings.php:40
+msgid "Advanced"
+msgstr ""
+
+#: src/Settings.php:62
+msgid "Paper size"
+msgstr ""
+
+#: src/Settings.php:65
+msgid "A4"
+msgstr ""
+
+#: src/Settings.php:66
+msgid "US Letter"
+msgstr ""
+
+#: src/Settings.php:72
+msgid "Open PDFs"
+msgstr ""
+
+#: src/Settings.php:75
+msgid "In the browser (easy printing)"
+msgstr ""
+
+#: src/Settings.php:76
+msgid "As a file download"
+msgstr ""
+
+#: src/Settings.php:82
+msgid "Font"
+msgstr ""
+
+#: src/Settings.php:85
+msgid "DejaVu Sans – supports most languages (recommended)"
+msgstr ""
+
+#: src/Settings.php:86
+msgid "Helvetica – smaller files, Western European characters only"
+msgstr ""
+
+#: src/Settings.php:92
+msgid "Accent color"
+msgstr ""
+
+#: src/Settings.php:98
+msgid "Customer downloads"
+msgstr ""
+
+#: src/Settings.php:99
+msgid "Show a \"Download invoice\" button in My Account once an invoice has been issued"
+msgstr ""
+
+#: src/Settings.php:105
+msgid "Guest downloads"
+msgstr ""
+
+#: src/Settings.php:106
+msgid "Show the invoice link on the order received page and the order tracking result"
+msgstr ""
+
+#: src/Settings.php:107
+msgid "Guests get a signed link that only works for that order and expires. Order IDs alone never give access."
+msgstr ""
+
+#: src/Settings.php:113
+msgid "Guest link lifetime (hours)"
+msgstr ""
+
+#: src/Settings.php:123
+msgid "Logo"
+msgstr ""
+
+#: src/Settings.php:124
+msgid "PNG or JPEG from the Media Library. Shown on invoices and packing slips."
+msgstr ""
+
+#: src/Settings.php:130
+msgid "Logo height (px)"
+msgstr ""
+
+#: src/Settings.php:138
+msgid "Store name"
+msgstr ""
+
+#: src/Settings.php:140
+msgid "Leave empty to use the site title."
+msgstr ""
+
+#: src/Settings.php:145
+msgid "Address"
+msgstr ""
+
+#: src/Settings.php:147
+msgid "Leave empty to use the store address from WooCommerce > Settings > General."
+msgstr ""
+
+#: src/Settings.php:158
+msgid "Phone"
+msgstr ""
+
+#: src/Settings.php:164
+msgid "Website"
+msgstr ""
+
+#: src/Settings.php:170
+msgid "Tax ID label"
+msgstr ""
+
+#: src/Settings.php:171
+msgid "VAT ID"
+msgstr ""
+
+#: src/Settings.php:176
+msgid "Tax / VAT ID"
+msgstr ""
+
+#: src/Settings.php:182
+msgid "Extra details"
+msgstr ""
+
+#: src/Settings.php:183
+msgid "For example a company registration number or bank details."
+msgstr ""
+
+#: src/Settings.php:191
+msgid "Template"
+msgstr ""
+
+#: src/Settings.php:198 src/Settings.php:329
+msgid "Document title"
+msgstr ""
+
+#: src/Settings.php:204
+msgid "Number prefix"
+msgstr ""
+
+#: src/Settings.php:205
+msgid "Placeholders: {Y} year, {y} two-digit year, {m} month, {d} day of the invoice date."
+msgstr ""
+
+#: src/Settings.php:211
+msgid "Number suffix"
+msgstr ""
+
+#: src/Settings.php:217
+msgid "Minimum digits"
+msgstr ""
+
+#: src/Settings.php:218
+msgid "Pads the number with zeros, for example 4 gives 0001."
+msgstr ""
+
+#: src/Settings.php:226
+msgid "Next invoice number"
+msgstr ""
+
+#: src/Settings.php:232
+msgid "Date format"
+msgstr ""
+
+#: src/Settings.php:233
+msgid "Leave empty to use the WordPress date format. Uses PHP date characters, for example d/m/Y."
+msgstr ""
+
+#: src/Settings.php:239
+msgid "Item prices"
+msgstr ""
+
+#: src/Settings.php:240
+msgid "Excluding tax adds a tax column; taxes are always listed in the totals."
+msgstr ""
+
+#: src/Settings.php:243
+msgid "Excluding tax"
+msgstr ""
+
+#: src/Settings.php:244
+msgid "Including tax"
+msgstr ""
+
+#: src/Settings.php:250
+msgid "Show on the invoice"
+msgstr ""
+
+#: src/Settings.php:251
+msgid "Shipping address (when the order has one)"
+msgstr ""
+
+#: src/Settings.php:258 src/Settings.php:343
+msgid "Customer email address"
+msgstr ""
+
+#: src/Settings.php:265 src/Settings.php:350
+msgid "Customer phone number"
+msgstr ""
+
+#: src/Settings.php:272 src/Settings.php:357
+msgid "Product SKU"
+msgstr ""
+
+#: src/Settings.php:279 src/Settings.php:364
+msgid "Variation details and item meta"
+msgstr ""
+
+#: src/Settings.php:286 templates/invoice/classic.php:90
+msgid "Payment method"
+msgstr ""
+
+#: src/Settings.php:293 src/Settings.php:378 templates/invoice/classic.php:93 templates/packing-slip/default.php:76
+msgid "Shipping method"
+msgstr ""
+
+#: src/Settings.php:300 src/Settings.php:385 templates/invoice/classic.php:167 templates/invoice/modern.php:159 templates/packing-slip/default.php:132
+msgid "Customer note"
+msgstr ""
+
+#: src/Settings.php:307
+msgid "Refunds (listed below the original total, which stays unchanged)"
+msgstr ""
+
+#: src/Settings.php:313
+msgid "Notes / terms"
+msgstr ""
+
+#: src/Settings.php:314
+msgid "Printed below the totals, for example payment terms. Plain text."
+msgstr ""
+
+#: src/Settings.php:320 src/Settings.php:391
+msgid "Footer"
+msgstr ""
+
+#: src/Settings.php:321 src/Settings.php:392
+msgid "Printed at the bottom of every page. Plain text."
+msgstr ""
+
+#: src/Settings.php:335
+msgid "Show on the packing slip"
+msgstr ""
+
+#: src/Settings.php:336 templates/packing-slip/default.php:67
+msgid "Billing address"
+msgstr ""
+
+#: src/Settings.php:371
+msgid "Product weight"
+msgstr ""
+
+#: src/Settings.php:400
+msgid "Automatic invoices"
+msgstr ""
+
+#: src/Settings.php:401
+msgid "Issue the invoice automatically when an order reaches one of the statuses below"
+msgstr ""
+
+#: src/Settings.php:407
+msgid "Issue automatically on"
+msgstr ""
+
+#: src/Settings.php:413
+msgid "Invoices allowed for"
+msgstr ""
+
+#: src/Settings.php:414
+msgid "An invoice number is only ever issued for orders with one of these statuses (automatically, by email or by an admin). Failed and cancelled orders are excluded unless you add them here."
+msgstr ""
+
+#: src/Settings.php:420
+msgid "Attach the invoice to"
+msgstr ""
+
+#: src/Settings.php:421
+msgid "The invoice is only attached when the order status allows an invoice. If the order has no invoice yet, it is issued when the email is sent (once; later emails reuse the same number)."
+msgstr ""
+
+#: src/Settings.php:427
+msgid "Attach the packing slip to"
+msgstr ""
+
+#: src/Settings.php:435
+msgid "Debug log"
+msgstr ""
+
+#: src/Settings.php:436
+msgid "Log document generation to WooCommerce > Status > Logs (no customer data is logged)"
+msgstr ""
+
+#: src/Settings.php:442
+msgid "Delete all data on uninstall"
+msgstr ""
+
+#: src/Settings.php:443
+msgid "Delete settings, the invoice register and invoice numbers stored on orders when the plugin is deleted"
+msgstr ""
+
+#: src/Settings.php:444
+msgid "Keep this off unless you are sure: invoice numbers are accounting records and cannot be restored."
+msgstr ""
+
+#: src/Settings.php:551
+msgid "customer"
+msgstr ""
+
+#: src/Settings.php:551
+msgid "admin"
+msgstr ""
+
+#: src/Settings.php:686
+msgid "The next invoice number must be a whole number of 1 or more."
+msgstr ""
+
+#: src/Templates.php:31
+msgid "Classic"
+msgstr ""
+
+#: src/Templates.php:36
+msgid "Modern"
+msgstr ""
+
+#. translators: %s: template path.
+#: src/Templates.php:110
+#, php-format
+msgid "The PDF template %s was not found."
+msgstr ""
+
+#: src/Templates.php:119
+msgid "The PDF template could not be rendered."
+msgstr ""
+
+#: src/Temp_Files.php:117
+msgid "The temporary folder for PDF files could not be created. Check the permissions of the uploads folder."
+msgstr ""
+
+#: src/Temp_Files.php:122
+msgid "The temporary folder for PDF files could not be created."
+msgstr ""
+
+#: src/Temp_Files.php:132
+msgid "The PDF file could not be written."
+msgstr ""
+
+#: templates/invoice/classic.php:66 templates/invoice/modern.php:69
+msgid "Bill to"
+msgstr ""
+
+#: templates/invoice/classic.php:77 templates/invoice/modern.php:78 templates/packing-slip/default.php:56
+msgid "Ship to"
+msgstr ""
+
+#: templates/invoice/classic.php:87 templates/invoice/modern.php:88 templates/packing-slip/default.php:73
+msgid "Order number"
+msgstr ""
+
+#: templates/invoice/classic.php:88 templates/invoice/modern.php:89 templates/packing-slip/default.php:74
+msgid "Order date"
+msgstr ""
+
+#: templates/invoice/classic.php:112 templates/packing-slip/default.php:91
+msgid "Product"
+msgstr ""
+
+#: templates/invoice/classic.php:113 templates/invoice/modern.php:110 templates/packing-slip/default.php:95
+msgid "Qty"
+msgstr ""
+
+#: templates/invoice/classic.php:114
+msgid "Price"
+msgstr ""
+
+#: templates/invoice/classic.php:116 templates/invoice/modern.php:113
+msgid "Tax"
+msgstr ""
+
+#: templates/invoice/classic.php:118
+msgid "Total"
+msgstr ""
+
+#: templates/invoice/classic.php:127 templates/invoice/modern.php:124 templates/packing-slip/default.php:105
+msgid "SKU:"
+msgstr ""
+
+#. translators: %s: refunded quantity.
+#: templates/invoice/classic.php:148 templates/invoice/modern.php:140
+#, php-format
+msgid "%s refunded"
+msgstr ""
+
+#: templates/invoice/modern.php:47
+msgid "From"
+msgstr ""
+
+#: templates/invoice/modern.php:83
+msgid "Details"
+msgstr ""
+
+#: templates/invoice/modern.php:91
+msgid "Payment"
+msgstr ""
+
+#: templates/invoice/modern.php:94
+msgid "Shipping"
+msgstr ""
+
+#: templates/invoice/modern.php:109
+msgid "Description"
+msgstr ""
+
+#: templates/invoice/modern.php:111
+msgid "Unit price"
+msgstr ""
+
+#: templates/invoice/modern.php:115
+msgid "Amount"
+msgstr ""
+
+#: templates/invoice/modern.php:163
+msgid "Notes"
+msgstr ""
+
+#: templates/packing-slip/default.php:93
+msgid "Weight"
+msgstr ""
+
+#: templates/packing-slip/default.php:96
+msgid "Packed"
+msgstr ""
